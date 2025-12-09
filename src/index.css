@@ -1,0 +1,93 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: 'SpaceMono';
+  src: url('./assets/fonts/SpaceMono-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --color-grey-600: #3d6666;
+  --color-grey-550: #547878;
+  --color-grey-500: #5e7a7d;
+  --color-grey-400: #7f9d9f;
+  --color-grey-300: #9ebbbd;
+  --color-grey-200: #c5e4e7;
+  --color-grey-50: #f3f9fa;
+
+  --color-green-900: #00474b;
+  --color-green-800: #085c61;
+  --color-green-750: #0d686d;
+  --color-green-400: #26c2ae;
+  --color-green-200: #9fe8df;
+
+  --color-orange-400: #e17052;
+
+  --font-primary: 'SpaceMono', sans-serif;
+}
+
+@layer utilities {
+  .text-preset1 {
+    font-size: clamp(3rem, 3rem + 0vw, 3rem);
+    line-height: 1.1;
+    letter-spacing: -1px;
+    font-weight: 700;
+  }
+  .text-preset2 {
+    font-size: clamp(2rem, 2rem + 0vw, 2rem);
+    line-height: 1;
+    letter-spacing: -0.67px;
+    font-weight: 700;
+  }
+  .text-preset3 {
+    font-size: clamp(1.35rem, 1.35rem + 0vw, 1.35rem);
+    line-height: 1;
+    letter-spacing: 0;
+    font-weight: 700;
+  }
+  .text-preset4 {
+    font-size: clamp(1.25rem, 1.25rem + 0vw, 1.25rem);
+    line-height: 1;
+    letter-spacing: 0;
+    font-weight: 700;
+  }
+  .text-preset5 {
+    font-size: clamp(0.9rem, 0.9rem + 0vw, 0.9rem);
+    line-height: 1;
+    letter-spacing: 0;
+    font-weight: 700;
+  }
+  .text-preset6 {
+    font-size: clamp(0.8125rem, 0.8125rem + 0vw, 0.8125rem);
+    line-height: 1;
+    letter-spacing: 0;
+    font-weight: 700;
+  }
+  .text-preset7 {
+    font-size: clamp(1.5rem, 1.5rem + 0vw, 1.5rem);
+    line-height: 1.35;
+    letter-spacing: 10px;
+    font-weight: 700;
+  }
+}
+
+:root {
+  background-color: var(--color-white);
+  font-family: var(--font-primary);
+  color: var(--color-black);
+}
+
+input[type='number']::-webkit-inner-spin-button,
+input[type='number']::-webkit-outer-spin-button {
+  @apply appearance-none;
+  margin: 0;
+}
+
+input[type='number'] {
+  -moz-appearance: textfield;
+}
